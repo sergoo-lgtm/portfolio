@@ -1,0 +1,999 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yousef Serag | Backend .NET Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="loader-container">
+        <div class="loader-ring"></div>
+        <div class="loader-text">Loading<span class="dots"></span></div>
+    </div>
+
+    <div class="cursor">
+        <div class="cursor-dot"></div>
+        <div class="cursor-ring"></div>
+    </div>
+
+    <div class="particles-container" id="particles"></div>
+    <div class="grid-overlay"></div>
+
+    <nav class="navbar">
+        <div class="nav-logo" data-tilt>
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-name">YS</span>
+            <span class="logo-bracket">/&gt;</span>
+        </div>
+        <div class="nav-menu">
+            <a href="#home" class="nav-item active" data-text="Home">
+                <span class="nav-icon"><i class="fas fa-home"></i></span>
+                <span class="nav-text">Home</span>
+            </a>
+            <a href="#about" class="nav-item" data-text="About">
+                <span class="nav-icon"><i class="fas fa-user"></i></span>
+                <span class="nav-text">About</span>
+            </a>
+            <a href="#skills" class="nav-item" data-text="Skills">
+                <span class="nav-icon"><i class="fas fa-code"></i></span>
+                <span class="nav-text">Skills</span>
+            </a>
+            <a href="#projects" class="nav-item" data-text="Projects">
+                <span class="nav-icon"><i class="fas fa-folder"></i></span>
+                <span class="nav-text">Projects</span>
+            </a>
+            <a href="#services" class="nav-item" data-text="Services">
+                <span class="nav-icon"><i class="fas fa-cogs"></i></span>
+                <span class="nav-text">Services</span>
+            </a>
+            <a href="#experience" class="nav-item" data-text="Experience">
+                <span class="nav-icon"><i class="fas fa-briefcase"></i></span>
+                <span class="nav-text">Experience</span>
+            </a>
+            <a href="#contact" class="nav-item" data-text="Contact">
+                <span class="nav-icon"><i class="fas fa-envelope"></i></span>
+                <span class="nav-text">Contact</span>
+            </a>
+        </div>
+        <div class="nav-toggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient"></div>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge" data-animate="slideUp">
+                    <span class="badge-icon"><i class="fas fa-terminal"></i></span>
+                    <span class="badge-text">Backend Developer</span>
+                </div>
+                
+                <h1 class="hero-name" data-animate="slideUp" data-delay="100">
+                    <span class="name-line">Yousef</span>
+                    <span class="name-line accent">Serag</span>
+                </h1>
+                
+                <div class="hero-typing" data-animate="slideUp" data-delay="200">
+                    <span class="typing-label">I build</span>
+                    <div class="typing-wrapper">
+                        <span class="typing-text"></span>
+                        <span class="typing-cursor">|</span>
+                    </div>
+                </div>
+                
+                <p class="hero-description" data-animate="slideUp" data-delay="300">
+                    Crafting robust, scalable backend solutions with .NET ecosystem. 
+                    Expert in microservices architecture, API design, and cloud-native development.
+                </p>
+                
+                <div class="hero-buttons" data-animate="slideUp" data-delay="400">
+                    <a href="#projects" class="btn btn-primary">
+                        <span class="btn-text">View Projects</span>
+                        <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+                        <div class="btn-glow"></div>
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        <span class="btn-text">Let's Talk</span>
+                        <span class="btn-icon"><i class="fas fa-comments"></i></span>
+                    </a>
+                </div>
+
+                <div class="hero-stats" data-animate="slideUp" data-delay="500">
+                    <div class="stat">
+                        <span class="stat-number" data-count="2">0</span>
+                        <span class="stat-label">Years Exp</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="10">0</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-count="5">0</span>
+                        <span class="stat-label">Clients</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual" data-animate="fadeIn" data-delay="200">
+                <div class="visual-container">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-dots">
+                                <span></span>
+                                <span></span>
+                                <span></span>
+                            </div>
+                            <div class="window-title">backend.cs</div>
+                        </div>
+                        <div class="window-body">
+                            <div class="code-line"><span class="code-keyword">public class</span> <span class="code-class">Developer</span></div>
+                            <div class="code-line"><span class="code-bracket">{</span></div>
+                            <div class="code-line"><span class="code-keyword">public string</span> Name <span class="code-operator">=></span> <span class="code-string">"Yousef Serag"</span>;</div>
+                            <div class="code-line"><span class="code-keyword">public string</span> Role <span class="code-operator">=></span> <span class="code-string">".NET Backend Dev"</span>;</div>
+                            <div class="code-line"><span class="code-keyword">public string</span>[] Skills <span class="code-operator">=></span> <span class="code-keyword">new</span>[]</div>
+                            <div class="code-line"><span class="code-bracket">{</span></div>
+                            <div class="code-line code-indent"><span class="code-string">"C#"</span>, <span class="code-string">".NET Core"</span>,</div>
+                            <div class="code-line code-indent"><span class="code-string">"SQL"</span>, <span class="code-string">"Docker"</span>,</div>
+                            <div class="code-line code-indent"><span class="code-string">"Kubernetes"</span>, <span class="code-string">"Azure"</span></div>
+                            <div class="code-line"><span class="code-bracket">};</span></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"><span class="code-keyword">public async Task</span> <span class="code-method">BuildAmazingApps</span>()</div>
+                            <div class="code-line"><span class="code-bracket">{</span></div>
+                            <div class="code-line code-indent"><span class="code-keyword">await</span> <span class="code-method">CreateAPIs</span>();</div>
+                            <div class="code-line code-indent"><span class="code-keyword">await</span> <span class="code-method">DesignDatabase</span>();</div>
+                            <div class="code-line code-indent"><span class="code-keyword">await</span> <span class="code-method">DeployToCloud</span>();</div>
+                            <div class="code-line"><span class="code-bracket">}</span></div>
+                            <div class="code-line"><span class="code-bracket">}</span></div>
+                        </div>
+                    </div>
+
+                    <div class="floating-elements">
+                        <div class="float-icon fi-1" data-float><i class="fab fa-microsoft"></i></div>
+                        <div class="float-icon fi-2" data-float><i class="fab fa-docker"></i></div>
+                        <div class="float-icon fi-3" data-float><i class="fas fa-database"></i></div>
+                        <div class="float-icon fi-4" data-float><i class="fab fa-aws"></i></div>
+                        <div class="float-icon fi-5" data-float><i class="fas fa-cloud"></i></div>
+                        <div class="float-icon fi-6" data-float><i class="fas fa-network-wired"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-progress">
+            <div class="progress-bar"></div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <span class="scroll-text">Scroll Down</span>
+            <div class="scroll-mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="section-header">
+            <span class="section-tag" data-animate="fadeIn">Who Am I</span>
+            <h2 class="section-title" data-animate="slideUp">About Me</h2>
+        </div>
+        
+        <div class="about-content">
+            <div class="about-image" data-animate="fadeIn">
+                <div class="image-container">
+                    <div class="image-inner">
+                        <img src="myphoto.jpeg" alt="Yousef Serag" class="image-avatar">
+                    </div>
+                    <div class="image-ring"></div>
+                    <div class="image-ring ring-2"></div>
+                    <div class="code-snippet">
+                        <span class="snippet-line"><span class="keyword">var</span> dev = <span class="keyword">new</span> <span class="class">Dev</span>();</span>
+                        <span class="snippet-line">dev.Name = <span class="string">"Yousef"</span>;</span>
+                        <span class="snippet-line">devPassion = <span class="string">"Code"</span>;</span>
+                    </div>
+                </div>
+                <div class="floating-badge">
+                    <span class="badge-emoji"><i class="fas fa-code"></i></span>
+                    <span class="badge-text">2+ Years</span>
+                </div>
+            </div>
+            
+            <div class="about-info">
+                <div class="info-card" data-animate="slideUp" data-delay="100">
+                    <h3><i class="fas fa-rocket"></i> Backend Specialist</h3>
+                    <p>
+                        I'm a passionate Backend .NET Developer with expertise in building 
+                        enterprise-grade applications. I specialize in creating scalable microservices, 
+                        designing efficient databases, and deploying cloud-native solutions.
+                    </p>
+                </div>
+                
+                <div class="info-card" data-animate="slideUp" data-delay="200">
+                    <h3><i class="fas fa-graduation-cap"></i> What I Do</h3>
+                    <p>
+                        From designing robust APIs to orchestrating containers with Kubernetes, 
+                        I handle the entire backend ecosystem. My focus is on writing clean, 
+                        maintainable code that powers modern applications.
+                    </p>
+                </div>
+                
+                <div class="capabilities" data-animate="slideUp" data-delay="300">
+                    <h4>Core Capabilities</h4>
+                    <div class="cap-grid">
+                        <div class="cap-item">
+                            <div class="cap-icon"><i class="fas fa-server"></i></div>
+                            <span>API Development</span>
+                        </div>
+                        <div class="cap-item">
+                            <div class="cap-icon"><i class="fas fa-database"></i></div>
+                            <span>Database Design</span>
+                        </div>
+                        <div class="cap-item">
+                            <div class="cap-icon"><i class="fas fa-cube"></i></div>
+                            <span>Microservices</span>
+                        </div>
+                        <div class="cap-item">
+                            <div class="cap-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                            <span>Cloud Deployment</span>
+                        </div>
+                        <div class="cap-item">
+                            <div class="cap-icon"><i class="fas fa-shield-alt"></i></div>
+                            <span>Security</span>
+                        </div>
+                        <div class="cap-item">
+                            <div class="cap-icon"><i class="fas fa-sync-alt"></i></div>
+                            <span>CI/CD Pipelines</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="section-header">
+            <span class="section-tag" data-animate="fadeIn">Tech Stack</span>
+            <h2 class="section-title" data-animate="slideUp">Skills & Technologies</h2>
+        </div>
+        
+        <div class="skills-container">
+            <div class="skill-sphere-container" data-animate="fadeIn">
+                <div class="sphere-wrapper">
+                    <div class="sphere">
+                        <div class="sphere-item" data-skill="C#" data-level="95"><i class="fab fa-microsoft"></i></div>
+                        <div class="sphere-item" data-skill=".NET" data-level="96"><i class="fas fa-dot-circle"></i></div>
+                        <div class="sphere-item" data-skill="SQL" data-level="92"><i class="fas fa-database"></i></div>
+                        <div class="sphere-item" data-skill="Docker" data-level="90"><i class="fab fa-docker"></i></div>
+                        <div class="sphere-item" data-skill="K8s" data-level="88"><i class="fas fa-dharmachakra"></i></div>
+                        <div class="sphere-item" data-skill="Entity" data-level="94"><i class="fas fa-puzzle-piece"></i></div>
+                        <div class="sphere-item" data-skill="Azure" data-level="85"><i class="fab fa-microsoft"></i></div>
+                        <div class="sphere-item" data-skill="AWS" data-level="82"><i class="fab fa-aws"></i></div>
+                        <div class="sphere-item" data-skill="Git" data-level="90"><i class="fab fa-git-alt"></i></div>
+                        <div class="sphere-item" data-skill="CI/CD" data-level="87"><i class="fas fa-infinity"></i></div>
+                    </div>
+                </div>
+                <div class="sphere-glow"></div>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-category" data-animate="slideUp" data-delay="100">
+                    <div class="category-header">
+                        <div class="cat-icon"><i class="fas fa-code"></i></div>
+                        <h3>Languages & Frameworks</h3>
+                        <div class="cat-line"></div>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percentage="95">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-microsoft"></i> C#</span>
+                                <span class="skill-value">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 95%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="96">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-gem"></i> .NET / .NET Core</span>
+                                <span class="skill-value">96%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 96%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="90">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-js-square"></i> JavaScript</span>
+                                <span class="skill-value">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 90%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="88">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-js"></i> TypeScript</span>
+                                <span class="skill-value">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 88%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="85">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-python"></i> Python</span>
+                                <span class="skill-value">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 85%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-animate="slideUp" data-delay="200">
+                    <div class="category-header">
+                        <div class="cat-icon"><i class="fas fa-layer-group"></i></div>
+                        <h3>Backend & Database</h3>
+                        <div class="cat-line"></div>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percentage="94">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-puzzle-piece"></i> Entity Framework</span>
+                                <span class="skill-value">94%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 94%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="92">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-database"></i> SQL Server</span>
+                                <span class="skill-value">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 92%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="90">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-project-diagram"></i> ASP.NET MVC</span>
+                                <span class="skill-value">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 90%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="87">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-network-wired"></i> Web API / REST</span>
+                                <span class="skill-value">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 87%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="89">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-bolt"></i> gRPC / SignalR</span>
+                                <span class="skill-value">89%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 89%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-animate="slideUp" data-delay="300">
+                    <div class="category-header">
+                        <div class="cat-icon"><i class="fas fa-cloud"></i></div>
+                        <h3>DevOps & Cloud</h3>
+                        <div class="cat-line"></div>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percentage="90">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-docker"></i> Docker</span>
+                                <span class="skill-value">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 90%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="88">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-dharmachakra"></i> Kubernetes</span>
+                                <span class="skill-value">88%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 88%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="85">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-microsoft"></i> Azure</span>
+                                <span class="skill-value">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 85%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="82">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-aws"></i> AWS</span>
+                                <span class="skill-value">82%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 82%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="87">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-infinity"></i> CI/CD Pipeline</span>
+                                <span class="skill-value">87%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 87%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-animate="slideUp" data-delay="400">
+                    <div class="category-header">
+                        <div class="cat-icon"><i class="fas fa-paint-brush"></i></div>
+                        <h3>Frontend Basics</h3>
+                        <div class="cat-line"></div>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item" data-percentage="92">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-html5"></i> HTML5</span>
+                                <span class="skill-value">92%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 92%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="90">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-css3-alt"></i> CSS3</span>
+                                <span class="skill-value">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 90%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="75">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fab fa-react"></i> React.js</span>
+                                <span class="skill-value">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 75%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="70">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-wind"></i> Tailwind CSS</span>
+                                <span class="skill-value">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 70%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-percentage="80">
+                            <div class="skill-header">
+                                <span class="skill-name"><i class="fas fa-mobile-alt"></i> Responsive</span>
+                                <span class="skill-value">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" style="--fill: 80%"></div>
+                                <div class="skill-glow"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="section-header">
+            <span class="section-tag" data-animate="fadeIn">My Work</span>
+            <h2 class="section-title" data-animate="slideUp">Featured Projects</h2>
+        </div>
+
+        <div class="projects-filter" data-animate="fadeIn">
+            <button class="filter-btn active" data-filter="all">
+                <span class="btn-icon"><i class="fas fa-th"></i></span>
+                All Projects
+            </button>
+            <button class="filter-btn" data-filter="api">
+                <span class="btn-icon"><i class="fas fa-server"></i></span>
+                API / Backend
+            </button>
+            <button class="filter-btn" data-filter="web">
+                <span class="btn-icon"><i class="fas fa-globe"></i></span>
+                Web Apps
+            </button>
+            <button class="filter-btn" data-filter="cloud">
+                <span class="btn-icon"><i class="fas fa-cloud"></i></span>
+                Cloud / DevOps
+            </button>
+        </div>
+
+        <div class="projects-grid">
+            <div class="project-card" data-category="api" data-animate="slideUp" data-delay="100">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-image">
+                            <img src="project1.png" alt="E-Commerce API" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-bg bg-1" style="display:none;">
+                                <span class="placeholder-icon"><i class="fas fa-shopping-cart"></i></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-links">
+                                        <a href="https://github.com/sergoo-lgtm" target="_blank" class="link-btn"><i class="fab fa-github"></i></a>
+                                        <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="project-tag">Backend API</span>
+                            <h3>E-Commerce Web API</h3>
+                            <p>RESTful API for online store with product management, cart, orders, and payment integration.</p>
+                            <div class="project-tech">
+                                <span>.NET Core</span>
+                                <span>Web API</span>
+                                <span>EF Core</span>
+                                <span>SQL Server</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="api" data-animate="slideUp" data-delay="200">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-image">
+                            <img src="project2.png" alt="JWT Auth System" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-bg bg-2" style="display:none;">
+                                <span class="placeholder-icon"><i class="fas fa-user-shield"></i></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-links">
+                                        <a href="https://github.com/sergoo-lgtm" target="_blank" class="link-btn"><i class="fab fa-github"></i></a>
+                                        <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="project-tag">Authentication</span>
+                            <h3>JWT Auth System</h3>
+                            <p>Secure authentication system with JWT tokens, role-based authorization, and refresh tokens.</p>
+                            <div class="project-tech">
+                                <span>ASP.NET</span>
+                                <span>JWT</span>
+                                <span>Identity</span>
+                                <span>Refresh Token</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="api" data-animate="slideUp" data-delay="300">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-image">
+                            <img src="project3.png" alt="Inventory API" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-bg bg-3" style="display:none;">
+                                <span class="placeholder-icon"><i class="fas fa-database"></i></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-links">
+                                        <a href="https://github.com/sergoo-lgtm" target="_blank" class="link-btn"><i class="fab fa-github"></i></a>
+                                        <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="project-tag">Database</span>
+                            <h3>Inventory Management API</h3>
+                            <p>Backend API for inventory tracking with stock management, suppliers, and reporting features.</p>
+                            <div class="project-tech">
+                                <span>.NET Core</span>
+                                <span>EF Core</span>
+                                <span>SQL Server</span>
+                                <span>Dapper</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="api" data-animate="slideUp" data-delay="400">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-image">
+                            <img src="project4.png" alt="Email Service" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-bg bg-4" style="display:none;">
+                                <span class="placeholder-icon"><i class="fas fa-envelope"></i></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-links">
+                                        <a href="https://github.com/sergoo-lgtm" target="_blank" class="link-btn"><i class="fab fa-github"></i></a>
+                                        <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="project-tag">Background Jobs</span>
+                            <h3>Email Notification Service</h3>
+                            <p>Background job service for sending emails, notifications, and scheduled task processing.</p>
+                            <div class="project-tech">
+                                <span>Hangfire</span>
+                                <span>SMTP</span>
+                                <span>.NET Core</span>
+                                <span>Redis</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="api" data-animate="slideUp" data-delay="500">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-image">
+                            <img src="project5.png" alt="Task Management" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-bg bg-5" style="display:none;">
+                                <span class="placeholder-icon"><i class="fas fa-file-alt"></i></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-links">
+                                        <a href="https://github.com/sergoo-lgtm" target="_blank" class="link-btn"><i class="fab fa-github"></i></a>
+                                        <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="project-tag">Desktop App</span>
+                            <h3>Task Management System</h3>
+                            <p>Desktop application for managing tasks, projects, and team collaboration with local database.</p>
+                            <div class="project-tech">
+                                <span>WinForms</span>
+                                <span>.NET 6</span>
+                                <span>SQLite</span>
+                                <span>Entity Framework</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" data-category="api" data-animate="slideUp" data-delay="600">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <div class="card-image">
+                            <img src="project6.png" alt="Sales Dashboard" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="image-bg bg-6" style="display:none;">
+                                <span class="placeholder-icon"><i class="fas fa-chart-line"></i></span>
+                            </div>
+                            <div class="card-overlay">
+                                <div class="overlay-content">
+                                    <div class="project-links">
+                                        <a href="https://github.com/sergoo-lgtm" target="_blank" class="link-btn"><i class="fab fa-github"></i></a>
+                                        <a href="#" class="link-btn"><i class="fas fa-external-link-alt"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-content">
+                            <span class="project-tag">Reporting</span>
+                            <h3>Sales Dashboard API</h3>
+                            <p>Backend API with analytics, reporting features, and data aggregation for sales dashboards.</p>
+                            <div class="project-tech">
+                                <span>.NET Core</span>
+                                <span>Web API</span>
+                                <span>Charts</span>
+                                <span>SQL Server</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="section-header">
+            <span class="section-tag" data-animate="fadeIn">What I Offer</span>
+            <h2 class="section-title" data-animate="slideUp">Services</h2>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" data-animate="scaleIn" data-delay="100">
+                <div class="service-icon">
+                    <i class="fas fa-server"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3>Backend Development</h3>
+                <p>Building robust, scalable backend systems using .NET Core, APIs, and microservices architecture.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> RESTful APIs</span>
+                    <span><i class="fas fa-check"></i> gRPC Services</span>
+                    <span><i class="fas fa-check"></i> Background Jobs</span>
+                </div>
+                <div class="service-number">01</div>
+            </div>
+
+            <div class="service-card featured" data-animate="scaleIn" data-delay="200">
+                <div class="featured-badge">Popular</div>
+                <div class="service-icon">
+                    <i class="fas fa-database"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3>Database Architecture</h3>
+                <p>Designing efficient database solutions with SQL Server, Entity Framework, and data modeling.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> Schema Design</span>
+                    <span><i class="fas fa-check"></i> Query Optimization</span>
+                    <span><i class="fas fa-check"></i> Data Migration</span>
+                </div>
+                <div class="service-number">02</div>
+            </div>
+
+            <div class="service-card" data-animate="scaleIn" data-delay="300">
+                <div class="service-icon">
+                    <i class="fab fa-docker"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3>DevOps & Cloud</h3>
+                <p>Deploying and managing applications on Azure, AWS with Docker and Kubernetes.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> CI/CD Pipelines</span>
+                    <span><i class="fas fa-check"></i> Container Orchestration</span>
+                    <span><i class="fas fa-check"></i> Monitoring</span>
+                </div>
+                <div class="service-number">03</div>
+            </div>
+
+            <div class="service-card" data-animate="scaleIn" data-delay="400">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                    <div class="icon-glow"></div>
+                </div>
+                <h3>Security & Auth</h3>
+                <p>Implementing robust authentication, authorization, and data security measures.</p>
+                <div class="service-features">
+                    <span><i class="fas fa-check"></i> OAuth2 / OIDC</span>
+                    <span><i class="fas fa-check"></i> JWT Tokens</span>
+                    <span><i class="fas fa-check"></i> Encryption</span>
+                </div>
+                <div class="service-number">04</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="section-header">
+            <span class="section-tag" data-animate="fadeIn">Career Path</span>
+            <h2 class="section-title" data-animate="slideUp">Work Experience</h2>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-line"></div>
+            
+            <div class="timeline-item" data-animate="slideLeft">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-ring"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <div class="timeline-date">2024 - Present</div>
+                        <div class="timeline-type">Freelance</div>
+                    </div>
+                    <h3>Freelance .NET Developer</h3>
+                    <h4>Self-Employed</h4>
+                    <p>Building custom backend solutions for clients. Developing REST APIs, database systems, and desktop applications using .NET technologies.</p>
+                    <div class="timeline-tags">
+                        <span>.NET Core</span>
+                        <span>Web API</span>
+                        <span>SQL Server</span>
+                        <span>Desktop Apps</span>
+                    </div>
+                    <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-animate="slideRight">
+                <div class="timeline-marker">
+                    <div class="marker-dot"></div>
+                    <div class="marker-ring"></div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-header">
+                        <div class="timeline-date">2023 - 2024</div>
+                        <div class="timeline-type">Freelance</div>
+                    </div>
+                    <h3>Junior Backend Developer</h3>
+                    <h4>Learning & Building</h4>
+                    <p>Completed various freelance projects while learning backend development. Focused on ASP.NET MVC, Entity Framework, and database design.</p>
+                    <div class="timeline-tags">
+                        <span>ASP.NET</span>
+                        <span>EF Core</span>
+                        <span>SQL</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <span class="section-tag" data-animate="fadeIn">Get In Touch</span>
+            <h2 class="section-title" data-animate="slideUp">Contact Me</h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="info-card-main" data-animate="slideUp" data-delay="100">
+                    <h3>Let's Work Together</h3>
+                    <p>Have a project in mind? Let's discuss how I can help bring your ideas to life with robust backend solutions.</p>
+                </div>
+
+                <div class="contact-list">
+                    <div class="contact-item" data-animate="slideUp" data-delay="200">
+                        <div class="item-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-label">Email</span>
+                            <span class="item-value">yousef.serag@dev.com</span>
+                        </div>
+                        <div class="item-arrow"><i class="fas fa-arrow-right"></i></div>
+                    </div>
+
+                    <div class="contact-item" data-animate="slideUp" data-delay="300">
+                        <div class="item-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-label">Phone</span>
+                            <span class="item-value">+1 (555) 123-4567</span>
+                        </div>
+                        <div class="item-arrow"><i class="fas fa-arrow-right"></i></div>
+                    </div>
+
+                    <div class="contact-item" data-animate="slideUp" data-delay="400">
+                        <div class="item-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="item-content">
+                            <span class="item-label">Location</span>
+                            <span class="item-value">Remote / Worldwide</span>
+                        </div>
+                        <div class="item-arrow"><i class="fas fa-arrow-right"></i></div>
+                    </div>
+                </div>
+
+                <div class="social-links" data-animate="slideUp" data-delay="500">
+                    <a href="https://github.com/sergoo-lgtm" target="_blank" class="social-btn"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/yousef-serag-b2b975243/" target="_blank" class="social-btn"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" data-animate="slideUp" data-delay="200">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" id="name" required>
+                        <label for="name">Your Name</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" required>
+                        <label for="email">Your Email</label>
+                        <div class="input-line"></div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="subject" required>
+                    <label for="subject">Subject</label>
+                    <div class="input-line"></div>
+                </div>
+                <div class="form-group textarea-group">
+                    <textarea id="message" rows="5" required></textarea>
+                    <label for="message">Your Message</label>
+                    <div class="input-line"></div>
+                </div>
+                <button type="submit" class="btn btn-submit">
+                    <span class="btn-text">Send Message</span>
+                    <span class="btn-icon"><i class="fas fa-paper-plane"></i></span>
+                    <div class="btn-border"></div>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="brand-logo">
+                    <span class="logo-bracket">&lt;</span>
+                    <span class="logo-name">YS</span>
+                    <span class="logo-bracket">/&gt;</span>
+                </div>
+                <p>Crafting robust backend solutions with passion and precision.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="https://github.com/sergoo-lgtm" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/yousef-serag-b2b975243/" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Yousef Serag. All rights reserved. Built with <i class="fas fa-heart"></i> and .NET</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
